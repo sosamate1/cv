@@ -1,0 +1,245 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV - Mateo Sosa</title>
+
+<!-- Íconos Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+  :root {
+    --color-primary: #1e3a8a;
+    --color-secondary: #4f46e5;
+    --color-bg: #f9fafb;
+    --color-text: #1f2937;
+    --color-muted: #6b7280;
+    --color-border: #e5e7eb;
+  }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-bg);
+  margin: 0;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 850px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 40px;
+  background-color: #eef2ff;
+}
+
+.info h1 {
+  margin: 0;
+  font-size: 2.3em;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.info h2 {
+  margin: 6px 0;
+  font-weight: 500;
+  font-size: 1.1em;
+  color: #64748b;
+}
+
+.contacto {
+  font-size: 0.95em;
+  margin-top: 10px;
+}
+
+.contacto a, .contacto span {
+  text-decoration: none;
+  color: var(--color-primary);
+  margin-right: 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.photo {
+  width: 130px;
+  height: 130px;
+  background: #dbeafe;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  color: var(--color-muted);
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+section {
+  padding: 25px 40px;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: 10px;
+}
+
+section:first-of-type {
+  background-color: #f3f4f6;
+  border-left: 4px solid #c7d2fe;
+  border-radius: 6px;
+}
+
+h3 {
+  color: var(--color-secondary);
+  margin: 0 0 12px;
+  border-left: 4px solid #a5b4fc;
+  padding-left: 8px;
+  text-transform: uppercase;
+  font-size: 1.1em;
+}
+
+.item {
+  margin-bottom: 20px;
+}
+
+.item h4 {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1em;
+}
+
+.item span {
+  display: block;
+  color: var(--color-muted);
+  font-size: 0.9em;
+  margin-bottom: 6px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+ul li {
+  margin-bottom: 6px;
+}
+
+footer {
+  padding: 20px 40px;
+  font-size: 0.85em;
+  color: var(--color-muted);
+  text-align: center;
+  background-color: #f9fafb;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  .photo {
+    width: 110px;
+    height: 110px;
+  }
+}
+</style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="info">
+        <h1>Mateo Sosa</h1>
+        <h2>Estudiante de Derecho</h2>
+        <div class="contacto">
+          <a href="mailto:mateososa0406@email.com"><i class="fa-solid fa-envelope"></i> mateososa0406@email.com</a>
+          <a href="tel:+59893451232"><i class="fa-solid fa-phone"></i> +598 93 451 232</a>
+          <span><i class="fa-solid fa-location-dot"></i> Montevideo, Uruguay</span>
+        </div>
+      </div>
+      <div class="photo">
+        <img src="mateo.jpg" alt="Foto de Mateo Sosa">
+      </div>
+    </header>
+
+    <section>
+      <h3>Perfil</h3>
+      <p>Soy un estudiante de 19 años de edad y actualmente estoy cursando 2do año de Facultad de Derecho. Soy una persona proactiva, responsable y comprometida, con gran disposición para aprender y adaptarme a nuevos desafíos. Me caracterizo por mi actitud positiva, organización y vocación por el trabajo en equipo. Actualmente busco mi primera experiencia laboral en el área de atención al cliente o tareas administrativas, donde pueda aplicar mis habilidades interpersonales y seguir aprendiendo.</p>
+    </section>
+
+    <section>
+      <h3>Experiencia</h3>
+      <div class="item">
+        <h4>Pasantía en Papelería Tijuana</h4>
+        <span>Verano 2023 — Montevideo, Uruguay</span>
+        <p>Atención al cliente, organización de inventario y asistencia en tareas administrativas. Desarrollé habilidades de comunicación y gestión eficiente del tiempo.</p>
+      </div>
+      <div class="item">
+        <h4>Pasantía en Aluminios del Uruguay</h4>
+        <span>Verano 2024 — Montevideo, Uruguay</span>
+        <p>Ventas directas y apoyo logístico. Participé en la atención comercial, manejo de stock y tareas de coordinación interna. Fortalecí mi capacidad de trabajo en equipo y orientación a resultados.</p>
+      </div>
+    </section>
+
+    <section>
+      <h3>Educación</h3>
+      <div class="item">
+        <h4>Bachillerato Humanístico</h4>
+        <span>Liceo Clara Jackson de Heber — Finalizado en 2022</span>
+      </div>
+      <div class="item">
+        <h4>Facultad de Derecho</h4>
+        <span>Universidad de la República — 2023 – Actualidad</span>
+      </div>
+    </section>
+
+    <section>
+      <h3>Habilidades</h3>
+      <ul>
+        <li>Responsabilidad y organización</li>
+        <li>Trabajo en equipo</li>
+        <li>Comunicación efectiva</li>
+        <li>Manejo básico de Microsoft Office</li>
+        <li>Aprendizaje rápido y adaptación</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Idiomas</h3>
+      <ul>
+        <li>Español — Nativo</li>
+        <li>Inglés — Intermedio</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Intereses</h3>
+      <p>Busco desarrollar mis habilidades de atención al cliente y trabajo en equipo, así como adquirir experiencia laboral que me ayude a crecer profesionalmente.</p>
+    </section>
+
+    <section>
+      <h3>Disponibilidad</h3>
+      <p>Part Time</p>
+    </section>
+
+    <footer>
+      © Mateo Sosa
+    </footer>
+  </div>
+</body>
+</html>
